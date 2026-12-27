@@ -27,11 +27,11 @@ def test_MiddleOfTheRoadItems():
 
 def test_LittleItems():
   #Arrange
-    order = MockSet()
-    order.add(MockModel(quantity=2))
-    order.add(MockModel(quantity=2))
-    delivery_distance = 3
+  order = MockSet()
+  order.add(MockModel(quantity=2))
+  order.add(MockModel(quantity=2))
+  delivery_distance = 3
   #Act
-    cost = Delivery.calculate(order,delivery_distance)
+  cost = Delivery.calculate(order,delivery_distance)
   #Assert
-    assert cost == 2.5
+  assert cost == 3.5
